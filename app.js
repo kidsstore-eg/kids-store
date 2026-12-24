@@ -415,7 +415,7 @@ function footerHTML(withWa = true) {
   const s = state.settings;
   return `<div class="foot">
     ${esc(s.store_name)} — ${esc(s.address)}<br>
-    تليفون: <a href="tel:${esc(s.phone)}">${esc(s.phone)}</a> · <a href="#/orders">طلباتي</a> · <a href="#/admin">دخول المحل</a>
+    تليفون: <a href="tel:${esc(s.phone)}">${esc(s.phone)}</a> · <a href="#/orders">طلباتي</a>
   </div>
   ${withWa ? `<a class="wa-float" href="https://wa.me/${esc(s.whatsapp)}" target="_blank" rel="noopener" aria-label="واتساب">${icon('wa')}</a>` : ''}`;
 }
